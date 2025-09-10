@@ -1,0 +1,11 @@
+# Compiled Java classes
+*.class
+bin/
+
+# Eclipse IDE files
+.settings/
+.project
+.classpath
+
+# Output paths folder
+paths/*.txt
